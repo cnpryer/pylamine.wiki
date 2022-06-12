@@ -16,3 +16,25 @@ from pylamine import get_sheet_data
 
 data = get_sheet_data("path.xlsx", sheet=0)
 ```
+
+To read sheet names from Excel files:
+
+```python
+from pylamine import get_sheet_names
+
+sheet_names = get_sheet_names("path.xlsx")
+```
+
+To read all *sheets* from Excel files:
+
+```python
+from pylamine import get_sheets
+
+sheets = get_sheets("path.xlsx")
+sheets
+```
+```
+[("Sheet1", [["a", "b", "c"]])
+```
+
+Note that `v0.1.x` focuses on `CalamineRow`s. In future versions `pylamine` will use more columnar-friendly formats.
