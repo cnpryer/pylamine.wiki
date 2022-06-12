@@ -13,7 +13,6 @@ To read `CalamineRow`s from Excel files in Python:
 ```python
 from pylamine import get_sheet_data
 
-
 data = get_sheet_data("path.xlsx", sheet=0)
 ```
 
