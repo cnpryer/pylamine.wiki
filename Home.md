@@ -18,6 +18,14 @@ from pylamine import get_sheet_data
 data = get_sheet_data("path.xlsx", sheet=0)
 ```
 
+To read `CalamineRow`s from Excel files in Python with sheet names:
+
+```python
+from pylamine import get_sheet_data
+
+data = get_sheet_data("path.xlsx", sheet="Sheet1")
+```
+
 To read sheet names from Excel files:
 
 ```python
