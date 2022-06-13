@@ -6,7 +6,9 @@ Welcome to the pylamine wiki!
 2. [Undecided] Add methods for writing to Excel.
 3. Default is a minimum state package for optimal Excel de-serialization for reading with IO buffers.
 
-## Pre-`v0.2.0`
+## Basic usage
+
+**NOTE: `pylamine` is favoring iteration over stability.
 
 To read `CalamineRow`s from Excel files in Python:
 
