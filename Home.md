@@ -2,9 +2,10 @@ Welcome to the pylamine wiki!
 
 ## Goals
 
-1. Robust library for interop with Calamine from Python.
+1. Basic Calamine interopt from Python.
 2. [Undecided] Add methods for writing to Excel.
-3. Default is a minimum state package for optimal Excel de-serialization for reading with IO buffers.
+3. Allow read-from-object for file object parameter values.
+3. Benchmarks
 
 ## Basic usage
 
