@@ -8,7 +8,7 @@ Welcome to the pylamine wiki!
 
 ## Basic usage
 
-**NOTE: `pylamine` is favoring iteration over stability.**
+**NOTE: `pylamine` is favoring iteration over API stability.**
 
 To read `CalamineRow`s from Excel files in Python:
 
